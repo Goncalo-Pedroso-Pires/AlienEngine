@@ -3,13 +3,20 @@
   "configurePresets": [
     {
       "name": "windows-debug",
-      "displayName": "AlienEngine - Windows x64 Debug (MSVC)",
-      "generator": "Visual Studio 17 2022",
+      "displayName": "AlienEngine - VS 2026 x64 Debug",
+      "generator": "Visual Studio 18 2026",
       "architecture": "x64",
       "binaryDir": "${sourceDir}/build/${presetName}",
       "cacheVariables": {
         "CMAKE_TOOLCHAIN_FILE": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake"
       }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "windows-debug",
+      "configurePreset": "windows-debug",
+      "configuration": "Debug"
     }
   ]
 }
