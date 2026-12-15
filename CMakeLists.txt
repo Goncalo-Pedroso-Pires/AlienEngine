@@ -13,7 +13,10 @@ find_package(imguizmo CONFIG REQUIRED)
 
 # 1. AlienCore: Static library with zero knowledge of ImGui or Editor UI
 add_library(AlienCore STATIC
+    AlienCore/Core/Engine.h
     AlienCore/Core/Engine.cpp
+    AlienCore/Renderer/GpuContext.h
+    AlienCore/Renderer/GpuContext.cpp
 )
 target_include_directories(AlienCore PUBLIC
     ${CMAKE_CURRENT_SOURCE_DIR}/AlienCore
